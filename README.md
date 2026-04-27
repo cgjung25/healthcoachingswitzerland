@@ -1,6 +1,6 @@
-# SHCC 2026 — Swiss Health Coaching Conference
+# HCS 2026 — Health Coaching Switzerland Conference
 
-Multilingual landing page for the **Swiss Health Coaching Conference 2026**, held in Neuchâtel on **24 June 2026**. Built as a static, single-page site with React (via Babel standalone) — no build step required.
+Multilingual landing page for the **Health Coaching Switzerland Conference 2026**, held in Neuchâtel on **24 June 2026**. Built as a static, single-page site with React (via Babel standalone) — no build step required.
 
 🔗 **Registration (Weezevent):** <https://my.weezevent.com/conference-coaching-de-sante>
 
@@ -45,8 +45,8 @@ Multilingual landing page for the **Swiss Health Coaching Conference 2026**, hel
 ## Local development
 
 ```bash
-git clone <repo-url> shcc-2026
-cd shcc-2026
+git clone <repo-url> hcs-2026
+cd hcs-2026
 
 # 1. Open directly
 open index.html

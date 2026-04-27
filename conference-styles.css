@@ -300,6 +300,7 @@
 @media (min-width: 800px) {
   .venue-card { grid-template-columns: 1.1fr 1fr; }
 }
+.venue-card--noimg { grid-template-columns: 1fr !important; max-width: 760px; margin-inline: auto; }
 .venue-card .img {
   min-height: 260px;
   background:

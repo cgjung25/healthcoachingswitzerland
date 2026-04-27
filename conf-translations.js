@@ -4,7 +4,7 @@ window.HCS_CONF_I18N = {
     banner: { lead: "Early-bird tickets open · Conference Neuchâtel, 24 June 2026", cta: "Register on Weezevent →" },
     nav: { audience: "Who for", program: "Program", speakers: "Speakers", venue: "Venue", pricing: "Pricing", register: "Register" },
     hero: {
-      pill: "SHCC · Conference 2026",
+      pill: "HCS · Conference 2026",
       title1: "Health Coaching",
       title2: "in Switzerland.",
       lede: "Challenges, realities and perspectives — a national gathering for professionals shaping the next decade of integrative care.",
@@ -61,9 +61,8 @@ window.HCS_CONF_I18N = {
       title: "Aula Jeanne-de-Hochberg · Neuchâtel.",
       h: "A 19th-century lecture hall in the historic university quarter.",
       p: "Fully equipped for hybrid sessions and four-language simultaneous translation. Within five minutes' walk of Neuchâtel railway station.",
-      addrLab: "Address", addr: "Av. du 1er-Mars 26, 2000 Neuchâtel",
-      transitLab: "Connections", transit: "8 min from Bern · 1h 10 from Zürich HB",
-      ph: "venue photograph · aula exterior"
+      addrLab: "Address", addr: "Auditoire ALG, rooms E301 / D301 — Rue Emile-Argand 11, 2000 Neuchâtel, Switzerland",
+      transitLab: "Connections", transit: "8 min from Bern · 1h 10 from Zürich HB"
     },
     price: {
       eyebrow: "Pricing",
@@ -98,7 +97,7 @@ window.HCS_CONF_I18N = {
     banner: { lead: "Tarif lève-tôt ouvert · Conférence Neuchâtel, 24 juin 2026", cta: "S'inscrire sur Weezevent →" },
     nav: { audience: "Public", program: "Programme", speakers: "Intervenants", venue: "Lieu", pricing: "Tarifs", register: "S'inscrire" },
     hero: {
-      pill: "SHCC · Conférence 2026",
+      pill: "HCS · Conférence 2026",
       title1: "Coaching de santé",
       title2: "en Suisse.",
       lede: "Enjeux, réalités et perspectives — une rencontre nationale des professionnels qui dessinent la prochaine décennie des soins intégratifs.",
@@ -116,7 +115,7 @@ window.HCS_CONF_I18N = {
         { t: "Professionnels de santé", b: "Les structures de remboursement actuelles limitent souvent la capacité d'accompagner pleinement les patients. Le coaching de santé propose une approche centrée sur la personne pour installer des changements de comportement durables." },
         { t: "Assurances", b: "L'envolée des coûts liés aux maladies chroniques, au vieillissement et aux modes de vie met les assureurs sous pression. De nouvelles approches doivent être intégrées pour freiner cette trajectoire." },
         { t: "Entreprises & RH", b: "En vertu du droit du travail, les entreprises sont légalement responsables d'offrir un environnement préservant la santé. Le coaching de santé améliore la résilience face au stress professionnel." },
-        { t: "Coachs", b: "Le coaching de santé est une spécialisation émergente en Suisse. Les besoins sont grands et la mission belle — venez découvrir où va la discipline." }
+        { t: "Coachs de santé", b: "Le coaching de santé est une spécialisation émergente en Suisse. Les besoins sont grands et la mission belle — venez découvrir où va la discipline." }
       ]
     },
     prog: {
@@ -155,9 +154,8 @@ window.HCS_CONF_I18N = {
       title: "Aula Jeanne-de-Hochberg · Neuchâtel.",
       h: "Un amphithéâtre du XIXe siècle dans le quartier universitaire historique.",
       p: "Entièrement équipé pour les sessions hybrides et la traduction simultanée en quatre langues. À cinq minutes à pied de la gare de Neuchâtel.",
-      addrLab: "Adresse", addr: "Av. du 1er-Mars 26, 2000 Neuchâtel",
-      transitLab: "Liaisons", transit: "8 min depuis Berne · 1h 10 depuis Zurich HB",
-      ph: "photo du lieu · extérieur de l'aula"
+      addrLab: "Adresse", addr: "Auditoire ALG, salles E301 / D301 — Rue Emile-Argand 11, 2000 Neuchâtel, Suisse",
+      transitLab: "Liaisons", transit: "8 min depuis Berne · 1h 10 depuis Zurich HB"
     },
     price: {
       eyebrow: "Tarifs",
@@ -192,7 +190,7 @@ window.HCS_CONF_I18N = {
     banner: { lead: "Frühbucher-Tickets verfügbar · Konferenz Neuenburg, 24. Juni 2026", cta: "Auf Weezevent anmelden →" },
     nav: { audience: "Zielgruppen", program: "Programm", speakers: "Referierende", venue: "Ort", pricing: "Tarife", register: "Anmelden" },
     hero: {
-      pill: "SHCC · Konferenz 2026",
+      pill: "HCS · Konferenz 2026",
       title1: "Gesundheitscoaching",
       title2: "in der Schweiz.",
       lede: "Herausforderungen, Realitäten und Perspektiven — ein nationales Treffen von Fachleuten, die das nächste Jahrzehnt integrativer Versorgung gestalten.",
@@ -249,9 +247,8 @@ window.HCS_CONF_I18N = {
       title: "Aula Jeanne-de-Hochberg · Neuenburg.",
       h: "Ein Hörsaal aus dem 19. Jahrhundert im historischen Universitätsquartier.",
       p: "Voll ausgestattet für hybride Formate und viersprachige Simultanübersetzung. Fünf Gehminuten vom Bahnhof Neuenburg.",
-      addrLab: "Adresse", addr: "Av. du 1er-Mars 26, 2000 Neuenburg",
-      transitLab: "Verbindungen", transit: "8 min ab Bern · 1h 10 ab Zürich HB",
-      ph: "Foto des Veranstaltungsorts · Aula aussen"
+      addrLab: "Adresse", addr: "Auditoire ALG, Säle E301 / D301 — Rue Emile-Argand 11, 2000 Neuenburg, Schweiz",
+      transitLab: "Verbindungen", transit: "8 min ab Bern · 1h 10 ab Zürich HB"
     },
     price: {
       eyebrow: "Tarife",
@@ -286,7 +283,7 @@ window.HCS_CONF_I18N = {
     banner: { lead: "Tariffa early-bird aperta · Conferenza Neuchâtel, 24 giugno 2026", cta: "Iscriviti su Weezevent →" },
     nav: { audience: "Pubblico", program: "Programma", speakers: "Relatori", venue: "Sede", pricing: "Tariffe", register: "Iscriviti" },
     hero: {
-      pill: "SHCC · Conferenza 2026",
+      pill: "HCS · Conferenza 2026",
       title1: "Health coaching",
       title2: "in Svizzera.",
       lede: "Sfide, realtà e prospettive — un incontro nazionale di professionisti che disegnano il prossimo decennio della cura integrativa.",
@@ -343,9 +340,8 @@ window.HCS_CONF_I18N = {
       title: "Aula Jeanne-de-Hochberg · Neuchâtel.",
       h: "Un'aula del XIX secolo nel quartiere universitario storico.",
       p: "Completamente attrezzata per sessioni ibride e traduzione simultanea in quattro lingue. A cinque minuti a piedi dalla stazione di Neuchâtel.",
-      addrLab: "Indirizzo", addr: "Av. du 1er-Mars 26, 2000 Neuchâtel",
-      transitLab: "Collegamenti", transit: "8 min da Berna · 1h 10 da Zurigo HB",
-      ph: "fotografia della sede · esterno aula"
+      addrLab: "Indirizzo", addr: "Auditoire ALG, sale E301 / D301 — Rue Emile-Argand 11, 2000 Neuchâtel, Svizzera",
+      transitLab: "Collegamenti", transit: "8 min da Berna · 1h 10 da Zurigo HB"
     },
     price: {
       eyebrow: "Tariffe",

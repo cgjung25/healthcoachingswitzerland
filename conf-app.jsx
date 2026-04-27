@@ -157,10 +157,7 @@ function ConfApp() {
         <div className="wrap">
           <span className="eyebrow"><span className="dot"></span>{t.venue.eyebrow}</span>
           <h2>{t.venue.title}</h2>
-          <div className="venue-card">
-            <div className="img" aria-hidden="true">
-              <span className="ph">{t.venue.ph}</span>
-            </div>
+          <div className="venue-card venue-card--noimg">
             <div className="body">
               <h3>{t.venue.h}</h3>
               <p>{t.venue.p}</p>
@@ -244,7 +241,7 @@ function ConfApp() {
           </div>
           <div className="footer-base">
             <span>{t.footer.base}</span>
-            <span>SHCC · v2026.1</span>
+            <span>HCS · v2026.1</span>
           </div>
         </div>
       </footer>

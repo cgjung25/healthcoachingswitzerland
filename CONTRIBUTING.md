@@ -1,12 +1,12 @@
 # Contributing
 
-Thanks for your interest in the SHCC 2026 landing.
+Thanks for your interest in the HCS 2026 landing.
 
 ## Quick start
 
 ```bash
-git clone <repo-url> shcc-2026
-cd shcc-2026
+git clone <repo-url> hcs-2026
+cd hcs-2026
 python3 -m http.server 8000
 # open http://localhost:8000
 ```
